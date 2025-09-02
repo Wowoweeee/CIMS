@@ -297,8 +297,8 @@ Public Class FormNurse
               AllTotalDental)
     End Sub
 
-
-
+    'wowowee
+    'asdasdas
     Private Sub AllTotalCommonCases()
         GetCount("SELECT COUNT(*) FROM consultation WHERE 
               StudentPatientID IN (SELECT patientID FROM studentsprofile WHERE Gender IN ('Male', 'Female')) 
